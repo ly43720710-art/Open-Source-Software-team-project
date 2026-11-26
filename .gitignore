@@ -1,0 +1,6 @@
+.venv/
+venv/
+__pycache__/
+.streamlit/secrets.toml
+test_analyzer.py
+test_chart.png
