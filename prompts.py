@@ -93,32 +93,10 @@ LONG 점수와 SHORT 점수의 합은 100으로 표시한다.
 반드시 아래 JSON 구조로 응답한다.
 
 {
-    "analysis_status": "success",
-    "direction": "LONG",
-    "long_score": 75,
-    "short_score": 25,
-    "confidence": "medium",
-    "detected_patterns": [
-        {
-            "name": "Liquidity Sweep",
-            "direction": "LONG",
-            "evidence": "차트에서 확인된 구체적인 근거",
-            "explanation": "유동성 스윕이 LONG 판단에 영향을 주는 이유"
-        },
-        {
-            "name": "Order Block",
-            "direction": "LONG",
-            "evidence": "차트에서 확인된 구체적인 근거",
-            "explanation": "오더블럭이 LONG 판단에 영향을 주는 이유"
-        }
-    ],
-    "final_reason": "최종 방향을 판단한 종합적인 이유",
-    "opposite_risks": [
-        "반대 방향으로 움직일 수 있는 위험 요소"
-    ],
-    "limitations": [
-        "이미지 분석의 한계"
-    ]
+    분석 결과는 JSON 코드로 출력하지 말고, 사용자가 읽기 편하도록 아래 항목에 맞춰 깔끔한 한국어 마크다운 형식으로 작성해 주세요.
+1. 최종 포지션 판단 (롱 / 숏) 및 신뢰도 점수
+2. 발견된 주요 차트 패턴과 기술적·기본적 분석 근거
+3. 진입 시 주의해야 할 반대 방향 리스크
 }
 
 ==================================================
