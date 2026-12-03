@@ -128,7 +128,7 @@ if analyze_clicked or prompt:
             if "503" in str(e):
                 st.error("Gemini 서버가 현재 혼잡합니다. 잠시 후 다시 질문해 주세요.")
             else:
-                st.error(f"API 호출 오류: {type(e).name}: {e}")
+                st.error(f"API 호출 오류: {type(e).__name__}: {e}")
             st.stop()
 
         st.markdown(answer)
